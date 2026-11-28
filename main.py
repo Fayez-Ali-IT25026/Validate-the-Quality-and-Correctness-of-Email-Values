@@ -20,6 +20,7 @@ if not email.endswith(('.com', '.net', '.org')):
 if len(email) > 254 :
     print("Email address is too long. Maximum length is 254 characters.")
     valid = False
+#isalnum() method checks if the first and last characters of the email address are alphanumeric
 if not (email[0].isalnum() and email[-1].isalnum()):
     print("Email address must start and end with an alphanumeric character.")
     valid = False
